@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BUTTERFLY MEDIA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <!-- Clickable logo returns to Home -->
+    <a href="#" class="brand-logo" data-action="home">
+      <span class="butterfly-icon">🦋</span>
+      <span class="brand-name">BUTTERFLY <span>MEDIA</span></span>
+    </a>
+
+    <nav class="nav">
+      <a href="#" data-action="home">Home</a>
+      <a href="#" data-action="section" data-section="films">AI Films</a>
+      <a href="#" data-action="section" data-section="books">AI Books</a>
+      <a href="#" data-action="section" data-section="games">AI Games</a>
+    </nav>
+
+    <button class="upload-btn" data-action="upload">
+      + Add My Content
+    </button>
+  </header>
+
+  <main id="app"></main>
+
+  <footer class="footer">
+    <div class="footer-logo">🦋 BUTTERFLY MEDIA</div>
+    <p>Original AI Films, Books & Games</p>
+    <a href="https://www.youtube.com/@butterflymedia-v8z"
+       target="_blank" rel="noopener">
+      Visit Our YouTube Channel ↗
+    </a>
+    <p>© 2026 Butterfly Media. All Rights Reserved.</p>
+  </footer>
+
+  <!-- Upload dialog -->
+  <div class="modal hidden" id="uploadModal">
+    <div class="modal-box">
+      <button class="close-btn" data-action="close-upload">×</button>
+
+      <h2>Add My Content</h2>
+      <p class="modal-subtitle">
+        Upload your own original content.
+      </p>
+
+      <form id="uploadForm">
+        <label>Content Section</label>
+        <select id="uploadSection" required>
+          <option value="films">AI Films</option>
+          <option value="books">AI Books</option>
+          <option value="games">AI Games</option>
+        </select>
+
+        <label>Content Type</label>
+        <select id="uploadType" required></select>
+
+        <label>Series / Collection Name</label>
+        <input id="collectionName" required
+               placeholder="Enter series or collection">
+
+        <label>Content Title</label>
+        <input id="contentTitle" required
+               placeholder="Enter title">
+
+        <label>Description</label>
+        <textarea id="contentDescription" required
+                  placeholder="Write description"></textarea>
+
+        <label>Cover Image</label>
+        <input id="coverFile" type="file"
+               accept="image/*" required>
+
+        <label>Content File</label>
+        <input id="mediaFile" type="file" required>
+
+        <label class="publish-toggle">
+          <input type="checkbox" id="publishContent" checked>
+          Publish content
+        </label>
+
+        <button type="submit" class="primary-btn">
+          Add Content
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
